@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instansi - Profil</title>
+
+<script src="https://lib.youware.com/youware-lib.1747145198.js" id="yourware-lib"></script>
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f2f2f2;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000;
+    color: white;
+    padding: 10px 20px;
+   
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+
+.star {
+    font-size: 24px;
+}
+
+.brand {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav ul li a.active {
+    background-color: #c0c0c0;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+}
+
+.logout {
+    font-weight: bold;
+}
+
+.baseline-logo {
+    display: flex;
+    align-items: center;
+}
+
+.baseline-logo img {
+    width: 70px;
+    height: auto;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px 20px;
+}
+
+.profile-container {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.profile-photo {
+    border: 2px solid #000;
+    border-radius: 5px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 200px;
+    height: 300px;
+}
+
+.user-icon {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 15px;
+    margin-top: 40px;
+}
+
+.user-icon img {
+    width: 100%;
+    height: auto;
+}
+
+.profile-photo p {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.profile-details {
+    border: 2px solid #000;
+    border-radius: 5px;
+    padding: 30px;
+    flex: 1;
+}
+
+.detail-row {
+    display: flex;
+    margin-bottom: 25px;
+    font-size: 20px;
+}
+
+.label {
+    width: 150px;
+    font-weight: bold;
+}
+
+.equals {
+    margin: 0 20px;
+    font-weight: bold;
+}
+
+.value {
+    flex: 1;
+}
+/*coba*/
+
+
+</style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="../../image/intsi.png" alt="Logo Satgas" class="logo">
+            <h1>Instansi</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="laporan.html">Laporan Masuk</a></li>
+                <li><a href="riwayat.html">Riwayat Penanganan</a></li>
+                <li><a href="chat.html">Chat</a></li>
+                <li><a href="#" class="active">Profil</a></li>
+                <li><a href="keluar.html" class="logout">Keluar</a></li>
+            </ul>
+        </nav>
+        <div class="baseline-logo">
+            <img src="../../image/biseling.png" alt="Baseline Logo">
+        </div>
+    </header>
+
+    <main>
+        <div class="profile-container">
+            <div class="profile-photo">
+                <div class="user-icon">
+                    <img src="https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png" alt="User Profile">
+                </div>
+                <p>Photo<br>Profil</p>
+            </div>
+            <div class="profile-details">
+                <div class="detail-row">
+                    <span class="label">Nama</span>
+                    <span class="equals">=</span>
+                    <span class="value">instansi</span>
+                </div>
+                <div class="detail-row">
+                    <span class="label">NIP</span>
+                    <span class="equals">=</span>
+                    <span class="value">0411112233</span>
+                </div>
+                <div class="detail-row">
+                    <span class="label">No tlpn</span>
+                    <span class="equals">=</span>
+                    <span class="value">085211154321</span>
+                </div>
+                <div class="detail-row">
+                    <span class="label">Email</span>
+                    <span class="equals">=</span>
+                    <span class="value">instansiim@gmail.com</span>
+                </div>
+                <div class="detail-row">
+                    <span class="label">Password</span>
+                    <span class="equals">=</span>
+                    <span class="value">12345678</span>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

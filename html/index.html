@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BISELING - Sistem Informasi Konseling</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f5f5f5;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 30px;
+    }
+
+    .logo {
+      max-width: 150px;
+      margin-bottom: 20px;
+    }
+
+    .content {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      width: 100%;
+      max-width: 1200px;
+    }
+
+    .left-panel {
+      background-color: #967be8;
+      color: white;
+      padding: 40px;
+      border-radius: 10px;
+      max-width: 450px;
+      flex: 1;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .left-panel h2 {
+      font-size: 20px;
+    }
+
+    .left-panel h1 {
+      font-size: 26px;
+      margin-top: 10px;
+    }
+
+    .divider {
+      width: 100%;
+      height: 2px;
+      background-color: white;
+      margin: 20px 0;
+    }
+
+    .institution {
+      font-size: 18px;
+      color: #003c8f;
+      font-weight: bold;
+    }
+
+    .brain-icon {
+      margin-top: 30px;
+      width: 100%;
+      max-width: 200px;
+    }
+
+    .right-panel {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      max-width: 600px;
+    }
+
+    .login-container {
+      background-color: #e1c5ff;
+      padding: 25px;
+      border-radius: 15px;
+      width: 100%;
+      max-width: 500px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .login-box {
+      background-color: #d0e8ff;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .login-title {
+      color: #5e259b;
+      font-size: 24px;
+      margin-bottom: 25px;
+      font-weight: bold;
+    }
+
+    .user-icons {
+      display: flex;
+      justify-content: space-around;
+      margin-bottom: 25px;
+    }
+
+    .user-icon {
+      width: 70px;
+      height: 70px;
+    }
+
+    .login-options {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+    }
+
+    .login-button {
+      background-color: #d0e8ff;
+      border: 2px solid #a3c1f4;
+      color: #333;
+      padding: 10px;
+      width: 100%;
+      font-weight: bold;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .login-button:hover {
+      background-color: #a3c1f4;
+    }
+
+    @media (max-width: 768px) {
+      .content {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .login-options {
+        flex-direction: column;
+      }
+
+      .login-button {
+        width: 100%;
+      }
+
+      .left-panel, .login-container {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="../image/biseling.png" alt="BISELING Logo" class="logo" />
+
+    <div class="content">
+      
+      <div class="left-panel">
+        <h2>Sistem Informasi</h2>
+        <h1>KONSELING DIGITAL UNTUK KESEHATAN MENTAL MAHASISWA</h1>
+        <div class="divider"></div>
+        <p class="institution">Politeknik Negeri Indramayu</p>
+        <img src="../image/otak.png" alt="Ilustrasi Otak" class="brain-icon" />
+      </div>
+
+      
+      <div class="right-panel">
+        <div class="login-container">
+          <div class="login-box">
+            <div class="login-title">Log-In</div>
+
+            <div class="user-icons">
+              <img src="../image/mhs.png" alt="Mahasiswa" class="user-icon" />
+              <img src="../image/intsi.png" alt="Instansi" class="user-icon" />
+              <img src="../image/stgs.png" alt="Satgas" class="user-icon" />
+            </div>
+
+            <div class="login-options">
+              <button class="login-button" onclick="location.href='mhs/login_mhs.html'">Mahasiswa</button>
+              <button class="login-button" onclick="location.href='instansi/login_instnsi.html'">INSTANSI</button>
+              <button class="login-button" onclick="location.href='satgas/login_stgs.html'">SATGAS</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

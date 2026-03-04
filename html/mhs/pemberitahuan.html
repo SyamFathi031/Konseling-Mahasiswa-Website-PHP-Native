@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BiSELING - Pemberitahuan</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f5f5f5;
+    }
+
+    .container {
+      display: flex;
+      min-height: 100vh;
+    }
+
+    .sidebar {
+      width: 260px;
+      background-color: #7C66DC;
+      color: white;
+      flex-shrink: 0;
+    }
+
+    .logo-container {
+      padding: 30px;
+      text-align: center;
+      background-color: #6A56C7;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      background-color: #8A77E5;
+      padding: 10px 20px;
+      border-radius: 20px;
+      display: inline-block;
+    }
+
+    .menu {
+      list-style: none;
+      padding: 0;
+    }
+
+    .menu-item {
+      padding: 15px 30px;
+      margin: 5px 10px;
+      border-radius: 12px;
+      transition: background-color 0.3s;
+    }
+
+    .menu-item:hover,
+    .menu-item.active {
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .menu-item a {
+      color: white;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+    }
+
+    .menu-item i {
+      margin-right: 15px;
+    }
+
+    .content {
+      flex-grow: 1;
+      padding: 40px;
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 30px;
+      color: #333;
+    }
+
+    .notification {
+      background-color: #E3F2FD;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+      position: relative;
+    }
+
+    .notification strong {
+      display: block;
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .time {
+      position: absolute;
+      right: 20px;
+      bottom: 15px;
+      font-size: 12px;
+      color: #666;
+    }
+
+    @media (max-width: 768px) {
+      .content {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    
+    <div class="sidebar">
+      <div class="logo-container">
+        <div class="logo">BiSELING</div>
+      </div>
+      <ul class="menu">
+        <li class="menu-item">
+          <a href="beranda.html"><i>🏠</i> Beranda</a>
+        </li>
+        <li class="menu-item">
+          <a href="profil.html"><i>👤</i> Profil</a>
+        </li>
+        <li class="menu-item">
+          <a href="chat-konselor.html"><i>💬</i> Chat Konselor</a>
+        </li>
+        <li class="menu-item active">
+          <a href="pemberitahuan.html"><i>🔔</i> Pemberitahuan</a>
+        </li>
+        <li class="menu-item">
+          <a href="pengaturan.html"><i>⚙️</i> Pengaturan</a>
+        </li>
+        <li class="menu-item">
+          <a href="keluar.html"><i>📤</i> Keluar</a>
+        </li>
+      </ul>
+    </div>
+
+    
+    <div class="content">
+      <h1>Pemberitahuan</h1>
+
+      <div class="notification">
+        <strong>Konselor</strong>
+        Jangan ragu untuk menghubungi saya jika Anda membutuhkan bantuan.
+        <div class="time">1 jam yang lalu</div>
+      </div>
+
+      <div class="notification">
+        <strong>Satgas</strong>
+        Laporan anda telah diterima dan sedang diproses.
+        <div class="time">2 jam yang lalu</div>
+      </div>
+
+      <div class="notification">
+        <strong>Konselor</strong>
+        Jadwal konseling Anda telah disetujui untuk hari Senin, 10 Mei 2023 pukul 10:00 WIB.
+        <div class="time">3 jam yang lalu</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

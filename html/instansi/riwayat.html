@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satgas - Riwayat Terbaru</title>
+<script src="https://lib.youware.com/youware-lib.1747145198.js" id="yourware-lib"></script>
+<style>
+    
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f2f2f2;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000;
+    color: white;
+    padding: 10px 20px;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.logo-container h1 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+}
+
+nav ul li a.active {
+    background-color: #c0c0c0;
+    color: white;
+    border-radius: 20px;
+    padding: 8px 15px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+}
+
+.user-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #00c6ff;
+}
+
+
+main {
+    padding: 20px;
+}
+
+.container {
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.filter-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.kategori {
+    display: flex;
+    flex-direction: column;
+}
+
+.kategori label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.dropdown {
+    position: relative;
+    width: 400px;
+}
+
+.dropdown select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    appearance: none;
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="12" height="6"><path d="M0 0l6 6 6-6z" fill="%23333"/></svg>') no-repeat;
+    background-position: right 10px center;
+    background-color: white;
+}
+
+.menu-btn {
+    background-color: #00c853;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+.report-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.report-table th, .report-table td {
+    padding: 15px;
+    text-align: left;
+}
+
+.report-table th {
+    font-weight: bold;
+}
+
+.report-table tbody tr {
+    border-bottom: 1px solid #ddd;
+}
+
+.status {
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.proses {
+    color: #FFC107;
+}
+
+.selesai {
+    color: #03A9F4;
+}
+
+.batal {
+    color: #F44336;
+}
+
+.action-btn {
+    background-color: #00c853;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 8px 25px;
+    font-size: 14px;
+    cursor: pointer;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f2f2f2;
+}
+
+
+
+
+
+</style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="../../image/intsi.png" alt="Logo Instansi" class="logo">
+            <h1>INSTANSI</h1>
+        </div>
+         <nav>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="laporan.html">Laporan Masuk</a></li>
+                <li><a href="#" class="active">Riwayat Penanganan</a></li>
+                <li><a href="chat.html">Chat</a></li>
+                <li><a href="profil.html">Profil</a></li>
+                <li><a href="keluar.html">Keluar</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <img src="../../image/biseling.png" alt="User" class="user-icon">
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>Laporan Terbaru</h2>
+            
+            <div class="filter-section">
+                <div class="kategori">
+                    <label for="kategori">Kategori</label>
+                    <div class="dropdown">
+                        <select id="kategori">
+                            <option value="">Pilih Kategori</option>
+                        </select>
+                    </div>
+                </div>
+                <button class="menu-btn">Menu</button>
+            </div>
+
+            <table class="report-table">
+                <thead>
+                    <tr>
+                        <th>No Pelapor</th>
+                        <th>Pelapor</th>
+                        <th>Masalah</th>
+                        <th>Tgl. Lapor</th>
+                        <th>Waktu</th>
+                        <th>Status</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>ID005</td>
+                        <td>Fathi</td>
+                        <td>Stress Akademik</td>
+                        <td>13/4/2025</td>
+                        <td>10.00</td>
+                        <td><span class="status proses">Proses</span></td>
+                        <td><button class="action-btn">Lihat</button></td>
+                    </tr>
+                    <tr>
+                        <td>ID004</td>
+                        <td>Sakir</td>
+                        <td>Kecemasan Sosial</td>
+                        <td>12/4/2025</td>
+                        <td>13.00</td>
+                        <td><span class="status selesai">Selesai</span></td>
+                        <td><button class="action-btn">Lihat</button></td>
+                    </tr>
+                    <tr>
+                        <td>ID003</td>
+                        <td>Vivie</td>
+                        <td>Kecemasan Sosial</td>
+                        <td>11/4/2025</td>
+                        <td>13.00</td>
+                        <td><span class="status selesai">Selesai</span></td>
+                        <td><button class="action-btn">Lihat</button></td>
+                    </tr>
+                    <tr>
+                        <td>ID002</td>
+                        <td>Arfin</td>
+                        <td>Depresi</td>
+                        <td>11/4/2025</td>
+                        <td>11.00</td>
+                        <td><span class="status batal">Batal</span></td>
+                        <td><button class="action-btn">Lihat</button></td>
+                    </tr>
+                    <tr>
+                        <td>ID001</td>
+                        <td>Syam</td>
+                        <td>Stress Akademik</td>
+                        <td>10/4/2025</td>
+                        <td>10.00</td>
+                        <td><span class="status selesai">Selesai</span></td>
+                        <td><button class="action-btn">Lihat</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+</body>
+</html>

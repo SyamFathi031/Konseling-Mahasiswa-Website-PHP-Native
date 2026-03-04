@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pendaftaran SATGAS</title>
+  
+<script src="https://lib.youware.com/youware-lib.1747145198.js" id="yourware-lib"></script>
+<style>
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f0f0f0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  background-color: #000;
+  color: white;
+  padding: 20px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.logo img {
+  height: 40px;
+}
+
+.container {
+  padding: 40px 80px;
+  flex: 1;
+}
+
+.form-title {
+  color: #2663a0;
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #2663a0;
+  padding-bottom: 10px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.form-group label {
+  font-size: 1.5rem;
+  font-weight: bold;
+  display: inline-block;
+  width: 180px;
+}
+
+.form-group .equal-sign {
+  margin: 0 15px;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.form-control {
+  flex: 1;
+  background-color: #bdd8f0;
+  padding: 15px;
+  border: none;
+  font-size: 1rem;
+  border-radius: 2px;
+}
+
+.form-control::placeholder {
+  color: #666;
+}
+
+.button-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 50px;
+}
+
+.btn {
+  padding: 15px 40px;
+  font-size: 1.5rem;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-back {
+  background-color: #69b4d3;
+  color: white;
+}
+
+.btn-back img {
+  margin-left: 10px;
+}
+
+.btn-submit {
+  background-color: #9081e7;
+  color: white;
+  font-weight: bold;
+  width: 180px;
+}
+
+@media (max-width: 768px) {
+  .header, .container {
+    padding: 20px 30px;
+  }
+  
+  .form-group {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .form-group label {
+    margin-bottom: 10px;
+    width: 100%;
+  }
+  
+  .form-group .equal-sign {
+    display: none;
+  }
+  
+  .form-control {
+    width: 100%;
+  }
+}
+</style>
+</head>
+<body>
+  <header class="header">
+    <h1>Sign-up</h1>
+    <div class="logo">
+      <img src="../../image/biseling.png" alt="Biseling Logo">
+    </div>
+  </header>
+
+  <div class="container">
+    <h2 class="form-title">Pendaftaran SATGAS</h2>
+
+    <form action="../../php/daftar_satgas.php" method="post">
+      <div class="form-group">
+        <label for="nama">Nama</label>
+        <div class="equal-sign"></div>
+        <input type="text" name="nama" id="nama" class="form-control" placeholder="Masukan Nama:" required>
+      </div>
+
+      <div class="form-group">
+        <label for="telepon">No. Telepon</label>
+        <div class="equal-sign"></div>
+        <input type="tel" name="telepon" id="telepon" class="form-control" placeholder="Masukan No tlpn:">
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <div class="equal-sign"></div>
+        <input type="email" name="email" id="email" class="form-control" placeholder="Masukan Email:">
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <div class="equal-sign"></div>
+        <input type="password" name="password" id="password" class="form-control" placeholder="Masukan Password">
+      </div>
+
+      <div class="button-container">
+        <button type="button" class="btn btn-back" onclick="location.href='/proyek1biseling/html/satgas/login_stgs.html'">BACK</button>
+        <button type="submit" class="btn btn-submit">Daftar</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Kuisioner Mental dan Konseling</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      background-color: #cce6ff;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      background: white;
+      width: 90%;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #888;
+    }
+    h2 {
+      text-align: center;
+      color: #004aad;
+    }
+    .subtext {
+      text-align: center;
+      color: #3366cc;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+    .steps {
+      display: flex;
+      justify-content: space-around;
+      margin-bottom: 10px;
+    }
+    .step {
+      color: #666;
+      font-weight: bold;
+    }
+    .step.active {
+      color: black;
+    }
+    .progress-bar {
+      --step: 33%;
+      height: 5px;
+      background: #aaa;
+      position: relative;
+      margin-bottom: 20px;
+    }
+    .progress-bar::before {
+      content: "";
+      position: absolute;
+      height: 5px;
+      background: black;
+      width: var(--step);
+    }
+    .question {
+      margin-bottom: 20px;
+    }
+    .question p, .question label {
+      font-weight: bold;
+    }
+    .options {
+      margin-left: 20px;
+      margin-top: 5px;
+    }
+    .options label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: normal;
+    }
+    textarea, select, input[type="datetime-local"] {
+      width: 100%;
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+    }
+    .next-button {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+    button {
+      background-color: #00c36f;
+      color: white;
+      font-size: 16px;
+      padding: 10px 25px;
+      border: 2px solid black;
+      border-radius: 12px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:hover {
+      background-color: #009f5b;
+    }
+    .hidden {
+      display: none;
+    }
+    .center {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <h2>Kuisioner Kondisi Mental Diri Sendiri</h2>
+    <div class="subtext">(Jawaban Kamu Akan Bersifat Rahasia dan hanya dapat dilihat oleh Konselor)</div>
+
+    <div class="steps">
+      <div class="step active" id="step1-label">Langkah 1</div>
+      <div class="step" id="step2-label">Langkah 2</div>
+      <div class="step" id="step3-label">Langkah 3</div>
+    </div>
+    <div class="progress-bar" id="progress"></div>
+
+    <!-- FORM 1 -->
+    <div id="form1">
+      <div class="question">
+        <p>1. Bagaimana suasana hatimu selama 7 hari terakhir?</p>
+        <div class="options">
+          <label><input type="radio" name="mood"> Baik</label>
+          <label><input type="radio" name="mood"> Sangat Baik</label>
+          <label><input type="radio" name="mood"> Buruk</label>
+          <label><input type="radio" name="mood"> Sangat Buruk</label>
+        </div>
+      </div>
+      <div class="question">
+        <p>2. Seberapa sering kamu merasa cemas akhir-akhir ini?</p>
+        <div class="options">
+          <label><input type="radio" name="cemas"> Tidak Pernah</label>
+          <label><input type="radio" name="cemas"> Jarang</label>
+          <label><input type="radio" name="cemas"> Kadang-kadang</label>
+          <label><input type="radio" name="cemas"> Sering</label>
+        </div>
+      </div>
+      <div class="question">
+        <p>3. Apakah kamu merasa kesulitan tidur atau istirahat dengan baik?</p>
+        <div class="options">
+          <label><input type="radio" name="tidur"> Tidak Pernah</label>
+          <label><input type="radio" name="tidur"> Setiap Malam</label>
+        </div>
+      </div>
+      <div class="next-button">
+        <button onclick="nextForm()">NEXT</button>
+      </div>
+    </div>
+
+    <!-- FORM 2 -->
+    <div id="form2" class="hidden">
+      <div class="question">
+        <p>4. Apakah kamu kehilangan minat dengan aktivitas yang kamu sukai?</p>
+        <div class="options">
+          <label><input type="radio" name="minat"> Tidak Pernah</label>
+          <label><input type="radio" name="minat"> Kadang-kadang</label>
+          <label><input type="radio" name="minat"> Sering</label>
+          <label><input type="radio" name="minat"> Hampir selalu</label>
+        </div>
+      </div>
+      <div class="question">
+        <p>5. Seberapa besar kamu merasa didukung oleh orang di sekitarmu?</p>
+        <div class="options">
+          <label><input type="radio" name="dukungan"> Sangat didukung</label>
+          <label><input type="radio" name="dukungan"> Cukup Didukung</label>
+          <label><input type="radio" name="dukungan"> Netral</label>
+          <label><input type="radio" name="dukungan"> Tidak terlalu didukung</label>
+          <label><input type="radio" name="dukungan"> Tidak didukung sama sekali</label>
+        </div>
+      </div>
+      <div class="question">
+        <p>6. Jenis Masalah Kesehatan Mental</p>
+        <div class="options">
+          <label><input type="radio" name="masalah"> Stress Akademik</label>
+          <label><input type="radio" name="masalah"> Kecemasan Sosial</label>
+          <label><input type="radio" name="masalah"> Depresi</label>
+        </div>
+      </div>
+      <div class="next-button">
+        <button onclick="nextToForm3()">NEXT</button>
+      </div>
+    </div>
+
+    <!-- FORM 3 -->
+    <div id="form3" class="hidden">
+      <div class="question">
+        <p>7. Apa yang paling sering kamu pikirkan akhir-akhir ini?</p>
+        <label>Jawaban Bebas :</label>
+        <textarea rows="3"></textarea>
+      </div>
+      <div class="question">
+        <p>8. Apa harapanmu dari sesi konseling ini?</p>
+        <label>Jawaban Bebas :</label>
+        <textarea rows="3"></textarea>
+      </div>
+      <div class="next-button">
+        <button onclick="showThanks()">Kirim Jawaban</button>
+      </div>
+    </div>
+
+    <!-- FORM 4 - Terima Kasih -->
+    <div id="form4" class="hidden center">
+      <h2>Terima kasih!</h2>
+      <p>Jawabanmu sudah berhasil dikirim untuk konselor, Konselor akan mengetahui isi mentalmu saat ini.</p>
+      <p>Lanjut untuk membuat janji dengan konselor.</p>
+      <button onclick="showForm5()">LANJUT</button>
+    </div>
+
+    <!-- FORM 5 - Jadwal Konseling -->
+    <div id="form5" class="hidden">
+      <h2>Buat Sesi Konseling</h2>
+      <p class="subtext">(Jawaban Kamu Akan Bersifat Rahasia dan hanya dapat dilihat oleh Konselor)</p>
+
+      <div class="question">
+        <label>Pilih Konselor</label>
+        <select>
+          <option>SAKIR ARFIN</option>
+          <option>NINA PUTRI</option>
+          <option>DEDI SUSANTO</option>
+        </select>
+      </div>
+      <div class="question">
+        <label>Pilih Tanggal & Waktu</label>
+        <input type="datetime-local">
+      </div>
+      <div class="question">
+        <label>Metode Konseling</label><br>
+        <label><input type="radio" name="metode"> Chat</label>
+        <label><input type="radio" name="metode"> Video call</label>
+        <label><input type="radio" name="metode"> Tatap muka</label>
+      </div>
+      <div class="question">
+        <label>Catatan Tambahan (Opsional)</label>
+        <textarea rows="3"></textarea>
+      </div>
+      <div class="next-button">
+        <button onclick="submitKonseling()">Kirim Jawaban</button>
+      </div>
+    </div>
+
+    <!-- FORM 6 - Final -->
+    <div id="form6" class="hidden center">
+      <h2>Terima kasih!</h2>
+      <p>Jawabanmu sudah berhasil dikirim. Konselor akan meninjau dan menanggapi segera mungkin.</p>
+      <button onclick="goHome()">Kembali ke beranda</button>
+    </div>
+
+  </div>
+
+  <script>
+    function nextForm() {
+      document.getElementById("form1").classList.add("hidden");
+      document.getElementById("form2").classList.remove("hidden");
+      document.getElementById("progress").style.setProperty("--step", "66%");
+      document.getElementById("step2-label").classList.add("active");
+    }
+
+    function nextToForm3() {
+      document.getElementById("form2").classList.add("hidden");
+      document.getElementById("form3").classList.remove("hidden");
+      document.getElementById("progress").style.setProperty("--step", "100%");
+      document.getElementById("step3-label").classList.add("active");
+    }
+
+    function showThanks() {
+      document.getElementById("form3").classList.add("hidden");
+      document.getElementById("form4").classList.remove("hidden");
+    }
+
+    function showForm5() {
+      document.getElementById("form4").classList.add("hidden");
+      document.getElementById("form5").classList.remove("hidden");
+    }
+
+    function submitKonseling() {
+      document.getElementById("form5").classList.add("hidden");
+      document.getElementById("form6").classList.remove("hidden");
+    }
+
+    function goHome() {
+      window.location.href = "beranda.html"; // Ganti dengan URL beranda aplikasi kamu
+    }
+  </script>
+</body>
+</html>

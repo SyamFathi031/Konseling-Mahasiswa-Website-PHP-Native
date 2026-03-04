@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satgas Dashboard</title>
+    <link rel="stylesheet" href="../../css/dashboard_stgs.css">
+<script src="https://lib.youware.com/youware-lib.1747145198.js" id="yourware-lib"></script></head>
+<body>
+    <header>
+        <div class="header-left">
+            <div class="logo">
+                <img src="../../image/logostgs.png" alt="Satgas Logo">
+            </div>
+            <h1>Satgas</h1>
+        </div>
+        <nav>
+            <ul>
+                <li class="active"><a href="#">Dashboard</a></li>
+                <li><a href="laporan.html">Laporan Masuk</a></li>
+                <li><a href="riwayat.html">Riwayat Penanganan</a></li>
+                <li><a href="profil.html">Profil</a></li>
+                <li><a href="keluar.html">Keluar</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <div class="icon">
+                <img src="../../image/biseling.png" alt="logo biseling">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="dashboard-summary">
+            <div class="card">
+                <h2>Laporan Masuk</h2>
+                <div class="number">12</div>
+                <p>Jumlah Laporan</p>
+            </div>
+            <div class="card">
+                <h2>Proses</h2>
+                <div class="number">6</div>
+                <p>Jumlah Laporan</p>
+            </div>
+            <div class="card">
+                <h2>Selesai</h2>
+                <div class="number">3</div>
+                <p>Jumlah Laporan</p>
+            </div>
+        </div>
+
+        <div class="dashboard-content">
+            <div class="chart-container">
+                <h2>Laporan Masuk</h2>
+                <img src="statistik.png" alt="Statistik Laporan" width="'150" height="200">
+                <div class="pie-chart">
+                    <canvas id="reportChart"></canvas>
+                    <div class="chart-legend">
+                        <div class="legend-item">
+                            <span class="color-dot stress"></span>
+                            <span>Stress Akademik</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="color-dot social"></span>
+                            <span>Kecemasan Sosial</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="color-dot depression"></span>
+                            <span>Depresi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <h2>Laporan Terbaru</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No Pelapor</th>
+                            <th>Pelapor</th>
+                            <th>Tgl. Lapor</th>
+                            <th>Waktu</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>ID001</td>
+                            <td>Fathi</td>
+                            <td>13/4/2025</td>
+                            <td>10.00</td>
+                            <td><span class="status-new">Baru</span></td>
+                        </tr>
+                        <tr>
+                            <td>ID002</td>
+                            <td>Sakir</td>
+                            <td>12/4/2025</td>
+                            <td>13.00</td>
+                            <td><span class="status-process">Proses</span></td>
+                        </tr>
+                        <tr>
+                            <td>ID003</td>
+                            <td>Vivie</td>
+                            <td>11/4/2025</td>
+                            <td>13.00</td>
+                            <td><span class="status-process">Proses</span></td>
+                        </tr>
+                        <tr>
+                            <td>ID004</td>
+                            <td>Arfin</td>
+                            <td>11/4/2025</td>
+                            <td>11.00</td>
+                            <td><span class="status-pending">Tertunda</span></td>
+                        </tr>
+                        <tr>
+                            <td>ID005</td>
+                            <td>Syam</td>
+                            <td>10/4/2025</td>
+                            <td>10.00</td>
+                            <td><span class="status-complete">Selesai</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/chart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

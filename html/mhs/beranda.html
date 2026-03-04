@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BiSELING - Beranda</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+        }
+
+        .container {
+            display: flex;
+            min-height: 100vh;
+        }
+
+        .sidebar {
+            width: 260px;
+            background-color: #7C66DC;
+            color: white;
+            flex-shrink: 0;
+        }
+
+        .logo-container {
+            padding: 30px;
+            text-align: center;
+            background-color: #6A56C7;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: white;
+            background-color: #8A77E5;
+            padding: 10px 20px;
+            border-radius: 20px;
+            display: inline-block;
+        }
+
+        .menu {
+            padding: 0;
+            list-style: none;
+        }
+
+        .menu-item {
+            padding: 15px 30px;
+            display: flex;
+            align-items: center;
+            margin: 5px 10px;
+            border-radius: 12px;
+            transition: all 0.3s;
+        }
+
+        .menu-item:hover,
+        .menu-item.active {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .menu-item a {
+            color: white;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            width: 100%;
+        }
+
+        .menu-item i {
+            margin-right: 15px;
+        }
+
+        .content {
+            flex-grow: 1;
+            padding: 30px;
+        }
+
+        .header {
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            color: #0D47A1;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        .cards-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .card {
+            background-color: #B4E0E8;
+            border-radius: 15px;
+            padding: 25px;
+            width: calc(33% - 17px);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h2 {
+            color: #0D47A1;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+
+        .card p {
+            color: #444;
+            margin-bottom: 20px;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .card-btn {
+            background-color: #9F7FFD;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .card-btn:hover {
+            background-color: #8A6CE5;
+        }
+
+        @media (max-width: 1024px) {
+            .cards-container {
+                flex-direction: column;
+            }
+
+            .card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <div class="logo-container">
+                <div class="logo">BiSELING</div>
+            </div>
+            <ul class="menu">
+                <li class="menu-item active">
+                    <a href="beranda.html"><i>🏠</i> Beranda</a>
+                </li>
+                <li class="menu-item">
+                    <a href="profil.html"><i>👤</i> Profil</a>
+                </li>
+                <li class="menu-item">
+                    <a href="chat-konselor.html"><i>💬</i> Chat Konselor</a>
+                </li>
+                <li class="menu-item">
+                    <a href="pemberitahuan.html"><i>🔔</i> Pemberitahuan</a>
+                </li>
+                <li class="menu-item">
+                    <a href="pengaturan.html"><i>⚙️</i> Pengaturan</a>
+                </li>
+                <li class="menu-item">
+                    <a href="keluar.html"><i>📤</i> Keluar</a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="content">
+            <div class="header">
+                <h1>Selamat Datang, Mahasiswa!</h1>
+            </div>
+
+            <div class="cards-container">
+                <div class="card">
+                    <h2>Mulai Konseling</h2>
+                    <p>Konsultasikan masalahmu secara rahasia dengan konselor profesional</p>
+                    <button class="card-btn" onclick="location.href='mulai-konseling.html'">Mulai</button>
+                </div>
+
+                <div class="card">
+                    <h2>Artikel Kesehatan Mental</h2>
+                    <p>Baca artikel dan tips bermanfaat untuk menjaga kesehatan mentalmu</p>
+                    <button class="card-btn" onclick="location.href='artikel.html'">Baca</button>
+                </div>
+
+                <div class="card">
+                    <h2>Testimoni</h2>
+                    <p>Bagikan pengalamanmu setelah mengikuti konseling.</p>
+                    <button class="card-btn" onclick="location.href='testimoni.html'">Tulis</button>
+                </div>
+
+                <div class="card">
+                    <h2>Riwayat Konseling</h2>
+                    <p>Lihat catatan sesi konseling yang telah kamu ikuti</p>
+                    <button class="card-btn" onclick="location.href='riwayat-konseling.html'">Lihat</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,228 @@
+        <!DOCTYPE html>
+        <html lang="id">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Satgas - Konfirmasi Keluar</title>
+            
+        <script src="https://lib.youware.com/youware-lib.1747145198.js" id="yourware-lib"></script>
+        <style>
+            /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f1f1f1;
+        }
+
+        /* Header styles */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            background-color: #000;
+            color: #fff;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            width: 40px;
+            height: 40px;
+            margin-right: 15px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 0 10px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+        }
+
+        nav ul li.active a {
+            background-color: #333;
+        }
+
+
+        .header-right .icon img {
+            width: 60PX;
+            height: 50px;
+        }
+
+        /* Header styles */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #000;
+            color: white;
+            padding: 10px 20px;
+            position: relative;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo {
+            width: 40px;
+            height: 40px;
+            margin-right: 10px;
+        }
+
+
+        h1 {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .keluar-btn {
+            background-color: rgba(255, 255, 255, 0.2);
+            padding: 8px 16px;
+            border-radius: 20px;
+        }
+
+        .siap-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .siap-btn img {
+            width: 70px;
+            height: auto;
+        }
+
+        /* Modal styles */
+        .modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgba(0, 0, 0, 0.6);
+        }
+
+        .modal-content {
+            background-color: white;
+            padding: 40px;
+            border-radius: 5px;
+            text-align: center;
+            border: 1px solid #000;
+            max-width: 500px;
+            width: 90%;
+        }
+
+        .modal-content h2 {
+            margin-bottom: 30px;
+            font-size: 24px;
+        }
+
+        .button-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        button {
+            padding: 12px 24px;
+            border-radius: 50px;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .ya-keluar {
+            background-color: #f93a3a;
+            color: white;
+        }
+
+        .batal {
+            background-color: #ccc;
+            color: #000;
+        }
+        </style>
+        </head>
+        <body>
+            <header>
+                <div class="logo-container">
+                        <img src="../../image/logostgs.png" alt="satgas Logo" class="logo">
+                    <h1>Satgas</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="dashboard_stgs.html">Dashboard</a></li>
+                        <li><a href="laporan.html">Laporan Masuk</a></li>
+                        <li><a href="riwayat.html">Riwayat Penanganan</a></li>
+                        <li><a href="profil.html">Profil</a></li>
+                        <li class="active"><a href="#">Keluar</a></li>
+                    </ul>
+                </nav>
+                <div class="siap-btn">
+                    <img src="../../image/biseling.png" alt="SIAP Icon">
+                </div>
+            </header>
+
+        <main>
+        <div class="modal">
+            <div class="modal-content">
+            <h2>Apakah Anda Yakin Ingin Keluar?</h2>
+            <div class="button-container">
+                <button class="ya-keluar">Ya, Keluar</button>
+                <button class="batal">Batal</button>
+            </div>
+            </div>
+        </div>
+        </main>
+
+        <script>
+        
+        document.querySelector('.ya-keluar').addEventListener('click', function () {
+            window.location.href = '../index.html'; 
+        });
+
+        document.querySelector('.batal').addEventListener('click', function () {
+            
+            document.querySelector('.modal').style.display = 'none';
+
+        });
+        </script>
+
+            </main>
+        </body>
+        </html>

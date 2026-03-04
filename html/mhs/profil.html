@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BiSELING - Profil Mahasiswa</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f5f5f5;
+    }
+
+    .container {
+      display: flex;
+      min-height: 100vh;
+    }
+
+   .sidebar {
+            width: 260px;
+            background-color: #7C66DC;
+            color: white;
+            flex-shrink: 0;
+    }
+
+    .logo-container {
+      padding: 30px;
+      text-align: center;
+      background-color: #6A56C7;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      background-color: #8A77E5;
+      padding: 10px 20px;
+      border-radius: 20px;
+      display: inline-block;
+    }
+
+    .menu {
+      list-style: none;
+      padding: 0;
+    }
+
+    .menu-item {
+      padding: 15px 30px;
+      margin: 5px 10px;
+      border-radius: 12px;
+      transition: background 0.3s;
+    }
+
+    .menu-item:hover,
+    .menu-item.active {
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .menu-item a {
+      text-decoration: none;
+      color: white;
+      display: flex;
+      align-items: center;
+    }
+
+    .menu-item i {
+      margin-right: 15px;
+    }
+
+    .content {
+      flex-grow: 1;
+      padding: 40px;
+    }
+
+    h1 {
+      color: #0D47A1;
+      font-size: 32px;
+      margin-bottom: 30px;
+    }
+
+    .profile-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .profile-box {
+      background-color: #90CAF9;
+      padding: 25px;
+      border-radius: 15px;
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .profile-box h2 {
+      font-size: 20px;
+      margin-bottom: 15px;
+      color: #0D47A1;
+    }
+
+    .profile-box p {
+      margin-bottom: 8px;
+      font-size: 16px;
+    }
+
+    .photo-box {
+      background-color: #eeeeee;
+      border: 2px dashed #bbb;
+      width: 200px;
+      height: 250px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: #666;
+      border-radius: 10px;
+    }
+
+    .illustration {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .illustration img {
+      width: 120px;
+    }
+
+    @media (max-width: 768px) {
+      .profile-container {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .photo-box {
+        width: 100%;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="sidebar">
+      <div class="logo-container">
+        <div class="logo">BiSELING</div>
+      </div>
+      <ul class="menu">
+        <li class="menu-item">
+          <a href="beranda.html"><i>🏠</i> Beranda</a>
+        </li>
+        <li class="menu-item active">
+          <a href="profil.html"><i>👤</i> Profil</a>
+        </li>
+        <li class="menu-item">
+          <a href="chat-konselor.html"><i>💬</i> Chat Konselor</a>
+        </li>
+        <li class="menu-item">
+          <a href="pemberitahuan.html"><i>🔔</i> Pemberitahuan</a>
+        </li>
+        <li class="menu-item">
+          <a href="pengaturan.html"><i>⚙️</i> Pengaturan</a>
+        </li>
+        <li class="menu-item">
+          <a href="keluar.html"><i>📤</i> Keluar</a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="content">
+      <h1>Profil Mahasiswa</h1>
+
+      <div class="profile-container">
+        <div class="photo-box">
+          Photo Profil
+        </div>
+
+        <div class="profile-box">
+          <p><strong>Nama</strong> = Fathi, Sakir, Vivie</p>
+          <p><strong>NIM</strong> = 24071234</p>
+          <p><strong>Jurusan</strong> = Teknik Informatika</p>
+          <p><strong>Kelas</strong> = 1A</p>
+          <p><strong>Prodi</strong> = Sistem Informasi Kota Cerdas</p>
+        </div>
+
+        <div class="profile-box">
+          <p><strong>No Telepon</strong> = 085212345678</p>
+          <p><strong>Email</strong> = Fathisakirvivie@gmail.com</p>
+          <p><strong>Alamat</strong> = Jln. Lohbener, Polindra</p>
+          <p><strong>Password</strong> = 123Proyek</p>
+        </div>
+      </div>
+
+      <div class="illustration">
+        <img src="https://img.icons8.com/color/144/user-male-circle--v2.png" alt="Profile Ilustrasi">
+      </div>
+    </div>
+  </div>
+</body>
+</html>
